@@ -4,6 +4,8 @@
 // @version      1
 // @description  Miniatures Twitter/X, Streamable, TikTok, Webmshare, YouTube dans jeuxvideo.com
 // @author       Knifos
+// @updateURL    https://raw.githubusercontent.com/Knifos/Miniatures-JVC/main/miniatures-jvc.user.js
+// @downloadURL  https://raw.githubusercontent.com/Knifos/Miniatures-JVC/main/miniatures-jvc.user.js
 // @match        https://www.jeuxvideo.com/forums/*
 // @icon         https://i.ibb.co/6cDfvGKD/play-button-icon-png-18910-Windows.jpg
 // @grant        none
